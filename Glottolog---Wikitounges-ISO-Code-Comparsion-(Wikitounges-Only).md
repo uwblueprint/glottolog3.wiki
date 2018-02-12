@@ -1,7 +1,7 @@
-There are 118 Entries.
+There are 118 entries.
 
 
-|ISO639-3|Language ID (Glottolog DB)|
+|ISO639-3|Name of Language|
 |-------------|-------------|
 |jkp|Karen (Paku), Mogpha, Mogwa, Monebwa, Monnepwa, Mopaga, Mopha, Pagu, Paku, Thalwepwe|
 |aze|Azerbaijani|

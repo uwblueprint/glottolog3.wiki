@@ -1,4 +1,6 @@
 There are 496 Entries.
+
+
 |ISO639-3|Language ID (Glottolog DB)|
 |-------------|-------------|
 |jkp|Karen (Paku), Mogpha, Mogwa, Monebwa, Monnepwa, Mopaga, Mopha, Pagu, Paku, Thalwepwe|

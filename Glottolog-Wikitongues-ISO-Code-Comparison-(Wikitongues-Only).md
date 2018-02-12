@@ -1,3 +1,5 @@
+Languoids that exist in Wikitongues' data that doesn't exist in Glottolog's data.
+
 There are 118 entries.
 
 

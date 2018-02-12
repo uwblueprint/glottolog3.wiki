@@ -1,3 +1,5 @@
+A list of languoids in Glottolog's data that don't exist in Wikitongues' data.
+
 There are 496 entries.
 
 |ISO639-3|Language ID (Glottolog DB)|

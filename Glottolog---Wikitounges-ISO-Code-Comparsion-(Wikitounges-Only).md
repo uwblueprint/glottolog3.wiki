@@ -1,4 +1,4 @@
-There are 496 Entries.
+There are 118 Entries.
 
 
 |ISO639-3|Language ID (Glottolog DB)|

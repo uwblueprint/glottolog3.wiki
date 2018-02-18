@@ -5,7 +5,7 @@
 Languoid properties:
 
 * id
-* hid (not sure what this is)
+* hid ("the id of a language in Harald's classification", not sure what this is)
 * name (string representing glottocode)
 * bookkeeping (boolean representing whether languoid is "retired" and only exists for bookkeeping purposes)
 * newick (not sure what data structure they use here, see [Newick format on Wikipedia](https://en.wikipedia.org/wiki/Newick_format))

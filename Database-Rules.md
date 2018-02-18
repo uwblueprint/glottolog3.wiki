@@ -17,3 +17,4 @@ These rules are from [glottolog's DB consistency check script](https://github.co
 * Glottolog names lack problematic characters (see code for more details)
 * Inactive languoids lack parent and children
 * Bookkeeping languoids lack children (not sure what the difference between bookkeeping and inactive languoids are. Both seem to be stored but not considered usable)
+* Treeclosuretable is correct (TODO: not sure what this means. Maybe that the language graph must be a tree?)

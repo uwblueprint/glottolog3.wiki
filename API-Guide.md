@@ -1,4 +1,4 @@
-Try out the API at https://uwbp-ontology.herokuapp.com/
+Try out the API at http://uwbp-ontology.herokuapp.com/
 
 # Search API
 

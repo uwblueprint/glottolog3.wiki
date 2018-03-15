@@ -35,7 +35,8 @@ This endpoint takes some parameters to identify a language, as well as a new ide
 This will return a JSON object with the following fields:
 ```
 {
-    "message": "Identifier successfully added.", // Or an error message if it failed
-    "identifier": "Test_011" // This property will not exist if it errors
+    "message": "Identifier successfully added.", // If successful
+    "identifier": "Test_011", // This property will not exist if it errors
+    "error": "err_msg" // Will exist if errors
 }
 ```

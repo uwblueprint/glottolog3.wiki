@@ -22,4 +22,16 @@ Coming soon.
 
 # Identifier Admin Endpoints
 
-Coming soon.
+This endpoint takes some parameters to identify a language, as well as a new identifier, and adds the identifier to the language. It is a POST request to /identifiers and it takes a JSON body with the following fields (an example below):
+{
+	"glottocode": "baka1272",
+	"language": "en",
+	"name": "Test_011",
+	"type": "name",
+	"description": "lexvo"
+}
+This will return a JSON object with the following fields:
+{
+    "message": "Identifier successfully added.", // Or an error message if it failed
+    "identifier": "Test_011" // This property will not exist if it errors
+}

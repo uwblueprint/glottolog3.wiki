@@ -2,7 +2,7 @@ Try out the API at http://uwbp-ontology.herokuapp.com/
 
 # Search API
 
-The endpoint currently takes GET requests to /bp/api/search/ (official name pending) with the search term embedded in the query string as 'bpsearch' (official name pending).
+The endpoint currently takes GET requests to `/bp/api/search/` (official name pending) with the search term embedded in the query string as 'bpsearch' (official name pending).
 
 Example: 
 
@@ -22,7 +22,7 @@ Coming soon.
 
 # Identifier Admin Endpoints
 
-This endpoint takes some parameters to identify a language, as well as a new identifier, and adds the identifier to the language. It is a POST request to /identifiers and it takes a JSON body with the following fields (an example below):
+This endpoint takes some parameters to identify a language, as well as a new identifier, and adds the identifier to the language. It is a POST request to `/identifiers` and it takes a JSON body with the following fields (an example below):
 ```
 {
 	"glottocode": "baka1272",

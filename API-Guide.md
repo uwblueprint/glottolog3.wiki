@@ -8,7 +8,7 @@ Example:
 
 To search for 'anglais' we can do
 
-`curl http://localhost:6543/bp/api/search?bpsearch=anglais`
+`curl http://uwbp-ontology.herokuapp.com/bp/api/search?bpsearch=anglais`
 
 This will return a list of JSON objects representing languoids with matching identifiers, so for this example, this is returned:
 

@@ -33,20 +33,63 @@ You can also GET at `/languoid/{id}`, e.g. `/languoid/stan1293`.
 
 # Identifier Admin Endpoints
 
-This endpoint takes some parameters to identify a language, as well as a new identifier, and adds the identifier to the language. It is a POST request to `/identifiers` and it takes a JSON body with the following fields (an example below):
+**/identifiers**
+This endpoint takes some parameters to manipulate identifiers for languages. 
+
+**POST** request to `/identifiers` for adding, takes a JSON body with the following fields (an example below):
 ```
 {
-	"glottocode": "baka1272",
-	"language": "en",
-	"name": "Test_011",
-	"type": "name",
-	"description": "lexvo"
+    "glottocode": "baka1272",
+    "lang": "en",
+    "name": "Test_011",
+    "type": "name",
+    "description": "lexvo" // Optional
 }
 ```
 This will return a JSON object with the following fields:
 ```
 {
     "message": "Identifier successfully added.", // If successful
+    "identifier": "Test_011", // This property will not exist if it errors
+    "error": "err_msg" // Will exist if errors
+}
+```
+**DELETE** request to `/identifiers` for deleting, takes a JSON body with the following fields (an example below):
+```
+{
+    "glottocode": "baka1272",
+    "lang": "en",
+    "name": "Test_011",
+    "type": "name",
+    "description": "lexvo" // Optional
+}
+```
+This will return a JSON object with the following fields:
+```
+{
+    "message": "{num deleted} identifier(s) successfully deleted.", // If successful
+    "identifier": "Test_011", // This property will not exist if it errors
+    "error": "err_msg" // Will exist if errors
+}
+```
+**POST** request to `/identifiers` for updating, takes a JSON body with the following fields (an example below):
+```
+{
+    "old" : {
+        "lang": "en",
+        "name": "Test_011",
+        "type": "name",
+        "description": "lexvo" // Optional
+    }, 
+    "new": {
+        // Any subset of the fields above that need to be updated
+    }
+}
+```
+This will return a JSON object with the following fields:
+```
+{
+    "message": "{num updated} identifier(s) successfully updated.", // If successful
     "identifier": "Test_011", // This property will not exist if it errors
     "error": "err_msg" // Will exist if errors
 }

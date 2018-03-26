@@ -18,7 +18,8 @@ The search API currently does not support whole/partial matching or restriction 
 
 # Languoid Admin Endpoints
 
-Coming soon.
+To add a languoid, create a POST request to `/languoid` with sample payload below:
+```
 
 # Identifier Admin Endpoints
 

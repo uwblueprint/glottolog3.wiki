@@ -35,7 +35,7 @@ You can also GET at `/languoid/{id}`, e.g. `/languoid/stan1293`.
 
 **/identifiers** - this endpoint takes some parameters to manipulate identifiers for languages. 
 
-**POST** request to `/identifiers` for adding, takes a JSON body with the following fields (an example below):
+**POST** request to `/identifier` for adding, takes a JSON body with the following fields (an example below):
 ```
 {
     "glottocode": "baka1272",

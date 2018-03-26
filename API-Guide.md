@@ -71,7 +71,7 @@ This will return a JSON object with the following fields:
     "error": "err_msg" // Will exist if errors
 }
 ```
-**POST** request to `/identifiers` for updating, takes a JSON body with the following fields (an example below):
+**PUT** request to `/identifiers` for updating, takes a JSON body with the following fields (an example below):
 ```
 {
     "old" : {

@@ -20,6 +20,16 @@ The search API currently does not support whole/partial matching or restriction 
 
 To add a languoid, create a POST request to `/languoid` with sample payload below:
 ```
+{
+    "id": "test0000", # this is the alphanumeric code (glottocode, probably)
+    "name": "Test",
+    "level": "dialect",
+    "status": "safe"
+}
+```
+There are also longitute, latitude, hid, bookkeeping and newick fields. The endpoints to add children, descendants, macroareas and countries to languoids are coming soon.
+
+You can also GET at `/languoid/{id}`, e.g. `/languoid/stan1293`.
 
 # Identifier Admin Endpoints
 

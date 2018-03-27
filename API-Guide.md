@@ -8,13 +8,13 @@ Example:
 
 To search for 'anglais' we can do
 
-`curl http://uwbp-ontology.herokuapp.com/bp/api/search?bpsearch=anglais`
+`curl http://uwbp-ontology.herokuapp.com/search?q=anglais&multilingual=true`
 
-This will return a list of JSON objects representing languoids with matching identifiers, so for this example, this is returned:
+The multilingual flag is required since 'anglais' is a non-english identifier. This will return a list of JSON objects representing languoids with matching identifiers, so for this example, this is returned:
 
-`[{"glottocode": "stan1293", "iso": "eng", "name": "English", "level": "language"}, {"glottocode": "midd1317", "iso": "enm", "name": "Middle English", "level": "language"}, {"glottocode": "tsha1245", "iso": "tsj", "name": "Tshangla", "level": "language"}]`
+`[{"glottocode": "stan1293", "iso": "eng", "name": "English", "matched_identifiers": ["Anglais moderne", "anglais"], "level": "language"}, {"glottocode": "midd1317", "iso": "enm", "name": "Middle English", "matched_identifiers": ["Moyen anglais", "anglais moyen (1100-1500)"], "level": "language"}, {"glottocode": "tsha1245", "iso": "tsj", "name": "Tshangla", "matched_identifiers": ["Tshanglaish"], "level": "language"}]`
 
-The search API currently does not support whole/partial matching or restriction to english identifiers only. Coming soon! 
+To restrict the search to whole word matches of the search term to language identifiers, the namequerytype flag should be set to whole, i.e. `/search?q=anglais&multilingual=true&namequerytype=whole`
 
 # Languoid Admin Endpoints
 

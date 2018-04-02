@@ -18,6 +18,10 @@ To restrict the search to whole word matches of the search term to language iden
 
 # Languoid Admin Endpoints
 
+### GET
+`/languoid/{id}`, e.g. `/languoid/stan1293` 
+
+### POST
 To add a languoid, create a POST request to `/languoid` with sample payload below:
 ```
 {
@@ -27,9 +31,32 @@ To add a languoid, create a POST request to `/languoid` with sample payload belo
     "status": "safe"
 }
 ```
-There are also longitute, latitude, hid, bookkeeping and newick fields. The endpoints to add children, descendants, macroareas and countries to languoids are coming soon.
+There are also longitute, latitude, hid, bookkeeping and newick fields. 
+To add a descendant, create a POST request to '/languoid/{glottocode}/descendant` with sample payload:
+```
+{
+    "descendant": "test0000"
+}
+```
+To add a child, create a POST request to '/languoid/{glottocode}/child` with sample payload:
+```
+{
+    "child": "test0000"
+}
+```
 
-You can also GET at `/languoid/{id}`, e.g. `/languoid/stan1293`.
+### PUT
+To change a languoid, create a PUT request to `/languoid/{id}` with sample payload:
+```
+{
+    "name": "Test",
+    "latitude": 0,
+    "longitude": 0
+}
+```
+
+### DELETE
+To delete a languoid, simply create a DELETE request to `/languoid/{id}`. This renders the languoid inactive and thus will not show up in search queries or requests.
 
 # Identifier Admin Endpoints
 

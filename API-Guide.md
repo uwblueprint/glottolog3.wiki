@@ -89,4 +89,4 @@ request to `/identifiers/{type}/{name}` for updating, takes a JSON body with the
     "description": "new"
 }
 ```
-This will return a JSON object of the updated identifier and a error message otherwise.
+This will return a JSON object of the updated identifier and an error message otherwise.

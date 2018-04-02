@@ -62,61 +62,31 @@ To delete a languoid, simply create a DELETE request to `/languoid/{id}`. This r
 
 **/identifiers** - this endpoint takes some parameters to manipulate identifiers for languages. 
 
-**POST** request to `/identifier` for adding, takes a JSON body with the following fields (an example below):
+###GET
+request to `/identifier/{type}/{name}` ie. `/identifier/name/Test_011`
+
+###POST
+request to `/identifier/{type}/{name}` for adding, takes a JSON body with the following fields (an example below):
 ```
 {
-    "glottocode": "baka1272",
     "lang": "en",
     "name": "Test_011",
     "type": "name",
-    "description": "lexvo" // Optional
+    "description": "lexvo"
 }
 ```
-This will return a JSON object with the following fields:
+This will return a JSON object with the added identifier on success and an error message on failure.
+
+### DELETE 
+request to `/identifiers/{type}/{name}` for deleting. Will return an empty JSON object if success and message if failed.
+
+### PUT 
+request to `/identifiers/{type}/{name}` for updating, takes a JSON body with the following fields (an example below):
 ```
 {
-    "message": "Identifier successfully added.", // If successful
-    "identifier": "Test_011", // This property will not exist if it errors
-    "error": "err_msg" // Will exist if errors
+    // Any subset of the fields above that need to be updated, for example:
+    "lang": "fr",
+    "description": "new"
 }
 ```
-**DELETE** request to `/identifiers` for deleting, takes a JSON body with the following fields (an example below):
-```
-{
-    "glottocode": "baka1272",
-    "lang": "en",
-    "name": "Test_011",
-    "type": "name",
-    "description": "lexvo" // Optional
-}
-```
-This will return a JSON object with the following fields:
-```
-{
-    "message": "{num deleted} identifier(s) successfully deleted.", // If successful
-    "identifier": "Test_011", // This property will not exist if it errors
-    "error": "err_msg" // Will exist if errors
-}
-```
-**PUT** request to `/identifiers` for updating, takes a JSON body with the following fields (an example below):
-```
-{
-    "old" : {
-        "lang": "en",
-        "name": "Test_011",
-        "type": "name",
-        "description": "lexvo" // Optional
-    }, 
-    "new": {
-        // Any subset of the fields above that need to be updated
-    }
-}
-```
-This will return a JSON object with the following fields:
-```
-{
-    "message": "{num updated} identifier(s) successfully updated.", // If successful
-    "identifier": "Test_011", // This property will not exist if it errors
-    "error": "err_msg" // Will exist if errors
-}
-```
+This will return a JSON object of the updated identifier and a error message otherwise.

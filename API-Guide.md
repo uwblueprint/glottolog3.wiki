@@ -62,10 +62,10 @@ To delete a languoid, simply create a DELETE request to `/languoid/{id}`. This r
 
 **/identifiers** - this endpoint takes some parameters to manipulate identifiers for languages. 
 
-###GET
+### GET
 request to `/identifier/{type}/{name}` ie. `/identifier/name/Test_011`
 
-###POST
+### POST
 request to `/identifier/{type}/{name}` for adding, takes a JSON body with the following fields (an example below):
 ```
 {
